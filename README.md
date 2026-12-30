@@ -1,4 +1,4 @@
-# 📱 Google Play Store: Market, Monetization & App Performance Analysis
+#  Google Play Store: Market, Monetization & App Performance Analysis
 
 ![SQL](https://img.shields.io/badge/SQL-Database%20Views-blue?style=flat-square&logo=postgresql)
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboards-F2C811?style=flat-square&logo=powerbi&logoColor=black)
@@ -9,7 +9,7 @@ An end-to-end **Data Analytics** project using **SQL** and **Power BI** to analy
 
 ---
 
-## 🎯 Project Objective
+##  Project Objective
 
 - **Market Landscape:** Understand which categories dominate in app supply, total installs, and user reviews.
 - **Monetization Analysis:** Compare Free vs. Paid business models and estimate paid revenue generation across categories.
@@ -19,7 +19,7 @@ An end-to-end **Data Analytics** project using **SQL** and **Power BI** to analy
 
 ---
 
-## 📊 Key Performance Indicators (KPIs)
+##  Key Performance Indicators (KPIs)
 
 | Metric | Value |
 | :--- | :--- |
@@ -34,7 +34,7 @@ An end-to-end **Data Analytics** project using **SQL** and **Power BI** to analy
 
 ---
 
-## 🗂️ Dataset & Data Cleaning Summary
+##  Dataset & Data Cleaning Summary
 
 - **Source:** Google Play Store Apps Dataset (`googleplaystore.csv`)
 - **Timeframe:** Apps last updated between 2010 and 2018
@@ -48,7 +48,7 @@ An end-to-end **Data Analytics** project using **SQL** and **Power BI** to analy
 
 ---
 
-## 🗄️ Database Schema
+##  Database Schema
 
 The project uses a single cleaned fact table: `play_store_apps`
 
@@ -72,7 +72,7 @@ The project uses a single cleaned fact table: `play_store_apps`
 
 ---
 
-## 🔍 Business Questions Answered (SQL Views)
+##  Business Questions Answered (SQL Views)
 
 All 14 business questions were solved by creating dedicated SQL views on top of `play_store_apps`, utilizing aggregations, filtering, subqueries, and window functions (`ROW_NUMBER()`):
 
@@ -98,7 +98,7 @@ All 14 business questions were solved by creating dedicated SQL views on top of 
 
 ---
 
-## 📈 Power BI Dashboards
+##  Power BI Dashboards
 
 Two interactive dashboards were built directly from the SQL views:
 
@@ -121,7 +121,7 @@ Two interactive dashboards were built directly from the SQL views:
 
 ---
 
-## 💡 Key Analytical Findings
+##  Key Analytical Findings
 
 - **Concentrated Market:** The top 5 categories hold 46% of all apps, while Game, Communication, and Tools capture 43% of total installs.
 - **Free Model Dominates:** 92.2% of apps are Free. Paid apps have a median of only 1K installs compared to 100K for Free apps, accounting for just **0.08%** of total installs and **0.31%** of total reviews.
@@ -130,7 +130,7 @@ Two interactive dashboards were built directly from the SQL views:
 
 ---
 
-## 🚀 Strategic Recommendations
+##  Strategic Recommendations
 
 1. **Avoid Saturated Niches Without Differentiation:** New developers should avoid crowded categories like Family and Tools unless offering a clear competitive edge; consider high-rated niches like **Personalization** and **Education**.
 2. **Leverage Freemium in High-Volume Categories:** Target Game, Communication, and Social with a Free model monetized via ads or in-app purchases.
@@ -140,7 +140,7 @@ Two interactive dashboards were built directly from the SQL views:
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **SQL:** Data querying, views, aggregations, subqueries, and window functions.
 - **Power BI:** Data modeling, DAX measures, and interactive dashboard design.
@@ -148,7 +148,7 @@ Two interactive dashboards were built directly from the SQL views:
 
 ---
 
-## ⚙️ How to Use This Repository
+##  How to Use This Repository
 
 1. **Clone the repository:**
    ```bash
