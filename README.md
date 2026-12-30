@@ -107,8 +107,7 @@ Two interactive dashboards were built directly from the SQL views:
 - Category-wise breakdowns for App Count, Installs, and Reviews.
 - Content rating distribution, Free vs. Paid donut chart, and top 5.0-rated apps by review count.
 
-> *Add your dashboard screenshot here:*
-> `![Market Overview Dashboard](images/dashboard_market_overview.png)`
+
 
 ### 2. Monetization Dashboard
 - Monetization KPIs (Total Apps, Paid Apps, Free Apps, Paid Reviews, Est. Paid Revenue).
@@ -116,8 +115,7 @@ Two interactive dashboards were built directly from the SQL views:
 - Paid vs. Free share of Installs (0.08% Paid) and Reviews (0.31% Paid).
 - Most expensive novelty apps (~$400) vs. regular paid apps under $50.
 
-> *Add your dashboard screenshot here:*
-> `![Monetization Dashboard](images/dashboard_monetization.png)`
+
 
 ---
 
